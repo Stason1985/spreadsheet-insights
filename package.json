@@ -1,0 +1,40 @@
+{
+  "name": "spreadsheet-insights-spru",
+  "version": "0.1.0",
+  "description": "Читает CSV и XLSX (zip+xml, без openpyxl), нормализует значения, считает сводку по колонкам, находит дубли и выбросы по IQR, пишет report.md, report.json и normalized.csv.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "spreadsheet-insights",
+    "csv",
+    "xlsx",
+    "excel",
+    "data",
+    "analysis",
+    "таблица",
+    "анализ",
+    "выгрузка"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/spreadsheet-insights.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "spreadsheet-insights-spru": "skills/spreadsheet-insights/scripts/spreadsheet-insights.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

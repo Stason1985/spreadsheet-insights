@@ -1,0 +1,20 @@
+{
+  "name": "io.github.Stason1985/spreadsheet-insights",
+  "version": "0.1.0",
+  "description": "Читает CSV и XLSX (zip+xml, без openpyxl), нормализует значения, считает сводку по колонкам, находит дубли и выбросы по IQR, пишет report.md, report.json и normalized.csv.",
+  "title": "Spreadsheet Insights — анализ CSV/XLSX без pandas",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "spreadsheet-insights-spru",
+      "version": "0.1.0"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp"
+    }
+  ]
+}
