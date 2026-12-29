@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stason1985/spreadsheet-insights",
-  "description": "Читает CSV и XLSX (zip+xml, без openpyxl), нормализует значения, считает сводку по колонкам, находит дубли и выбросы по IQR, пишет report.md, report.json и normalized.csv.",
+  "description": "Анализ CSV/XLSX без pandas: сводка по колонкам, дубли, выбросы по IQR.",
   "version": "0.1.0",
   "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp",
   "title": "Spreadsheet Insights — анализ CSV/XLSX без pandas",
