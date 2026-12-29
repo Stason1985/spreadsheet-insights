@@ -13,6 +13,12 @@ npx -y skills add Stason1985/spreadsheet-insights
 ```bash
 npx -y @szhmi/st-skills
 ```
+npx -y @szhmi/st-skills
+
+Или из GitHub (тот же набор из 21 навыка):
+```bash
+npx -y skills add Stason1985/st-skills
+```
 
 Ставит всю линейку (21 навык) в `~/.agents/skills`: конспекты, SQL, рассылки, видео, дизайн,
 лендинги, анимация, бренд, документы, лиды, исследования, цены и проверки.
