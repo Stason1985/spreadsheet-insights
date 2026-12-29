@@ -19,7 +19,7 @@ npx -y skills add Stason1985/spreadsheet-insights
 - CLI: `python3 skills/spreadsheet-insights/scripts/spreadsheet-insights.py --help`
 - Оффлайн-демо: `python3 skills/spreadsheet-insights/scripts/spreadsheet-insights.py --demo`
 - MCP: `https://spru-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp`
-- npm: `npx -y spreadsheet-insights-spru`
+- npm: `npx -y @szhmi/spreadsheet-insights-spru` (имя без области `spreadsheet-insights-spru` временно недоступно: лимит npm на новые имена)
 
 ## MCP-сервер
 
