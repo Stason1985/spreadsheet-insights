@@ -21,6 +21,12 @@ npx -y skills add Stason1985/spreadsheet-insights
 - MCP: `https://spru-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp`
 - npm: `npx -y spreadsheet-insights-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `spreadsheet_insights_run, spreadsheet_insights_demo, spreadsheet_insights_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
